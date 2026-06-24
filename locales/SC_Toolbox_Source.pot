@@ -1,0 +1,1552 @@
+# ============================================================
+# SC_Toolbox — Combined Translation Source (auto-generated)
+# ============================================================
+#
+# This file is regenerated automatically.  DO NOT translate
+# strings in this file — use Poedit to create a .po copy.
+#
+# Translator workflow:
+#   1. Open this .pot in Poedit → creates your .po file
+#   2. Translate strings and save
+#   3. When this .pot updates with new strings, open your
+#      .po in Poedit and click Catalogue → Update from POT
+#      file.  All your existing translations are preserved.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: SC_Toolbox 1.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-16 02:20+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: skills/DPS_Calculator/dps_ui/app.py:197
+msgid "#DPS CALCULATOR"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:406
+msgid "%(n)d plan option(s) — click a card to open details, pin to keep up to 5 open."
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:90
+msgid "%(n)d stop(s)"
+msgstr ""
+
+#: ui/settings_panel.py:844
+msgid "(Empty)"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/widgets.py:133
+msgid "(empty — click to select)"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:616
+msgid "AB speed:"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:812
+msgid "ALLOW ILLEGAL CARGO:"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/main_window.py:690
+msgid "API fetch failed — check internet"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:177
+msgid "Alpha"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:389
+msgid "Alpha T+P:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:574 skills/DPS_Calculator/dps_ui/app.py:578 skills/DPS_Calculator/dps_ui/app.py:588
+msgid "Alpha:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:183 skills/DPS_Calculator/dps_ui/constants.py:281
+msgid "Ammo"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:592
+msgid "Ammo Range:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:591
+msgid "Ammo Speed:"
+msgstr ""
+
+#: ui/settings_panel.py:429
+msgid "Apply"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:261
+msgid "Arm s"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:607
+msgid "Armor type:"
+msgstr ""
+
+#: ui/settings_panel.py:632
+msgid "Auto-hide while any tool window is open"
+msgstr ""
+
+#: ui/tiles.py:108 ui/tiles.py:163
+msgid "Available"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:783
+msgid "BASKET"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:74
+msgid "BASKET ROUTE"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1319
+msgid "BOMBS"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:797
+msgid "BULK"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:179
+msgid "BUY"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:889
+msgid "BUY LOCATION"
+msgstr ""
+
+#: core/skill_registry.py:65
+msgid "Battle Buddy"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:572 skills/DPS_Calculator/dps_ui/app.py:576 skills/DPS_Calculator/dps_ui/app.py:387
+msgid "Burst:"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:976 skills/Trade_Hub/trade_hub_data.py:43
+msgid "Buy At"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:890
+msgid "Buy location..."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:878
+msgid "Buy system..."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:2003
+msgid "CALCULATE"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1629
+msgid "CARGO CONFIGURATION"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:870 skills/Cargo_loader/cargo_app.py:888
+msgid "CARGO FILTER"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:208 skills/Trade_Hub/basket_view.py:282
+msgid "COMMODITIES TO ACQUIRE:"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:279
+msgid "COMMODITIES TO SELL:"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:901
+msgid "COMMODITY"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1848
+msgid "COMMODITY BRUSH"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1412
+msgid "COOLERS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:626
+msgid "COOLING"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:977 skills/Trade_Hub/trade_hub_app.py:982 skills/Trade_Hub/trade_hub_data.py:44 skills/Trade_Hub/trade_hub_data.py:49
+msgid "CS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:632
+msgid "CS signature:"
+msgstr ""
+
+#: ui/settings_panel.py:422
+msgid "Cancel"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1647
+msgid "Capacity"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:326
+msgid "Cap↓"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:613
+msgid "Cargo (SCU):"
+msgstr ""
+
+#: core/skill_registry.py:28
+msgid "Cargo Loader"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:2357 skills/Cargo_loader/cargo_app.py:2390
+msgid "Cargo plan files (*.json);;All files (*)"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:244
+msgid "Charge s"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:314
+msgid "Charges"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:984
+msgid "Check All"
+msgstr ""
+
+#: ui/main_window.py:687
+msgid "Checking for updates..."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:303
+msgid "Chrg"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:149 skills/DPS_Calculator/dps_ui/constants.py:163 skills/DPS_Calculator/dps_ui/constants.py:199 skills/DPS_Calculator/dps_ui/constants.py:211 skills/DPS_Calculator/dps_ui/constants.py:221
+msgid "Class"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1787
+msgid "Clear"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1881
+msgid "Clear Brush"
+msgstr ""
+
+#: ui/settings_panel.py:801
+msgid "Click a cell to assign a tool to that grid position."
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:122
+msgid "Click to view details · Pin to keep open"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1012
+msgid "Close"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:47 skills/Mining_Loadout/ui/constants.py:30
+msgid "Cluster"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:998 skills/Trade_Hub/trade_hub_data.py:64
+msgid "Commodity Chain"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1012 skills/Trade_Hub/trade_hub_data.py:75
+msgid "Commodity Mix"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:902
+msgid "Commodity..."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:245
+msgid "Cooldown"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:154
+msgid "Cooldown s"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:392
+msgid "Cooling:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:212
+msgid "Cool↓"
+msgstr ""
+
+#: core/skill_registry.py:59
+msgid "Craft Database"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:614
+msgid "Crew:"
+msgstr ""
+
+#: ui/main_window.py:503
+msgid "DISCORD"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:586
+msgid "DPS Burst:"
+msgstr ""
+
+#: core/skill_registry.py:22
+msgid "DPS Calculator"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:587
+msgid "DPS Sustained:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:573 skills/DPS_Calculator/dps_ui/app.py:577 skills/DPS_Calculator/dps_ui/app.py:388
+msgid "DPS:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:174
+msgid "DPS↓"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:332
+msgid "Defenses / Systems"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/components/turret_panel.py:95 skills/Mining_Loadout/ui/components/turret_panel.py:132
+msgid "Details"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:222
+msgid "Det↓"
+msgstr ""
+
+#: ui/settings_panel.py:677
+msgid "Disable"
+msgstr ""
+
+#: ui/settings_panel.py:682 ui/settings_panel.py:689
+msgid "Disabled"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:95
+msgid "Discord: SCMDB"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:204
+msgid "Dist"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:247
+msgid "Dist Dmg"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:610
+msgid "Dist dmg:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:603
+msgid "Dist resist:"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:985 skills/Trade_Hub/trade_hub_data.py:52
+msgid "Distance"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:308
+msgid "Dmg×"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:191
+msgid "Dmg↓"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:157 skills/DPS_Calculator/dps_ui/constants.py:167 skills/DPS_Calculator/dps_ui/constants.py:206 skills/DPS_Calculator/dps_ui/constants.py:215 skills/DPS_Calculator/dps_ui/constants.py:225 skills/DPS_Calculator/dps_ui/constants.py:256
+msgid "EM"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:630
+msgid "EM signature:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1299
+msgid "EMP GENERATORS"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:986 skills/Trade_Hub/trade_hub_data.py:53
+msgid "ETA"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1376
+msgid "EXTERNAL FUEL TANKS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:176
+msgid "Effic"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1517
+msgid "Empty"
+msgstr ""
+
+#: ui/settings_panel.py:677
+msgid "Enable"
+msgstr ""
+
+#: ui/settings_panel.py:682 ui/settings_panel.py:689
+msgid "Enabled"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1955
+msgid "Ending Income  (aUEC)"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:609
+msgid "Energy dmg:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:602
+msgid "Energy resist:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:203
+msgid "Enrg"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1000 skills/Trade_Hub/trade_hub_app.py:1015 skills/Trade_Hub/trade_hub_data.py:66 skills/Trade_Hub/trade_hub_data.py:78
+msgid "Est. Total Profit"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:38 skills/Mining_Loadout/ui/constants.py:18
+msgid "Ext Power"
+msgstr ""
+
+#: ui/main_window.py:435
+msgid "FLEET VIEWER"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:794
+msgid "FREIGHT MODE:"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:159
+msgid "Fabricator"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:312
+msgid "Fabricator has no data on LIVE -- switch to PTU for crafting blueprints"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:309
+msgid "Fabricator requires PTU -- switching..."
+msgstr ""
+
+#: skills/Mining_Loadout/ui/main_window.py:672
+msgid "Fetching UEX data…"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:259
+msgid "Fetching data from erkul.games…"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:360
+msgid "Fetching distances..."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1013 skills/Trade_Hub/trade_hub_data.py:76
+msgid "Fill %"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:272
+msgid "Filt Mod"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1896 skills/DPS_Calculator/dps_ui/widgets.py:284
+msgid "Filter"
+msgstr ""
+
+#: skills/Market_Finder/market_finder/ui/ship_table.py:75
+msgid "Filter ships..."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:589
+msgid "Fire Rate:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:295
+msgid "Force"
+msgstr ""
+
+#: ui/settings_panel.py:501
+msgid "Format: <shift>+1  <ctrl>+F2  <alt>+q  F5"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:155
+msgid "Fuel/Mm"
+msgstr ""
+
+#: ui/main_window.py:395
+msgid "GITHUB"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:150 skills/DPS_Calculator/dps_ui/constants.py:164
+msgid "Grade"
+msgstr ""
+
+#: ui/settings_panel.py:374
+msgid "Grid Layout"
+msgstr ""
+
+#: skills/Market_Finder/market_finder/ui/ship_table.py:80
+msgid "Ground"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:618
+msgid "H2 fuel:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:158 skills/DPS_Calculator/dps_ui/constants.py:168 skills/DPS_Calculator/dps_ui/constants.py:185 skills/DPS_Calculator/dps_ui/constants.py:216 skills/DPS_Calculator/dps_ui/constants.py:226 skills/DPS_Calculator/dps_ui/constants.py:232 skills/DPS_Calculator/dps_ui/constants.py:249 skills/DPS_Calculator/dps_ui/constants.py:255 skills/DPS_Calculator/dps_ui/constants.py:265 skills/DPS_Calculator/dps_ui/constants.py:276 skills/DPS_Calculator/dps_ui/constants.py:284 skills/DPS_Calculator/dps_ui/constants.py:289 skills/DPS_Calculator/dps_ui/constants.py:298 skills/DPS_Calculator/dps_ui/constants.py:315 skills/DPS_Calculator/dps_ui/constants.py:321 skills/DPS_Calculator/dps_ui/constants.py:327 skills/DPS_Calculator/dps_ui/constants.py:333
+msgid "HP"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:200
+msgid "HP↓"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:605
+msgid "HULL"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:239
+msgid "Health"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:596
+msgid "Health:"
+msgstr ""
+
+#: ui/tiles.py:157
+msgid "Hidden"
+msgstr ""
+
+#: ui/settings_panel.py:625
+msgid "Hide launcher when tool is active"
+msgstr ""
+
+#: ui/settings_panel.py:701
+msgid "Hotkey:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:391
+msgid "Hull:"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/main_window.py:248
+msgid "INVENTORY — GADGET"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:166 skills/DPS_Calculator/dps_ui/constants.py:214
+msgid "IR"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:631
+msgid "IR signature:"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:988 skills/Trade_Hub/trade_hub_data.py:55
+msgid "Income"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:43 skills/Mining_Loadout/ui/constants.py:25
+msgid "Inert Mat."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1047
+msgid "Initializing..."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:270 skills/DPS_Calculator/dps_ui/constants.py:305
+msgid "Instab"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:42 skills/Mining_Loadout/ui/constants.py:24
+msgid "Instability"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1990
+msgid "Invalid ending income"
+msgstr ""
+
+#: ui/settings_panel.py:983
+msgid "Invalid hotkey"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1983
+msgid "Invalid starting income"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:978
+msgid "Invest"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_data.py:45
+msgid "Invest..."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:975 skills/Trade_Hub/trade_hub_data.py:42
+msgid "Item"
+msgstr ""
+
+#: ui/settings_panel.py:725 ui/settings_panel.py:734
+msgid "Key Off"
+msgstr ""
+
+#: ui/settings_panel.py:725 ui/settings_panel.py:734
+msgid "Key On"
+msgstr ""
+
+#: ui/settings_panel.py:888
+msgid "LANGUAGE"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/components/turret_panel.py:80
+msgid "LASER HEAD"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:217 skills/Mission_Database/ui/app.py:129
+msgid "LIVE"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/components/stats_panel.py:92
+msgid "LOADOUT PRICE"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/components/stats_panel.py:36
+msgid "LOADOUT STATS"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:779
+msgid "LOOPS"
+msgstr ""
+
+#: ui/settings_panel.py:374
+msgid "Language"
+msgstr ""
+
+#: ui/tiles.py:117
+msgid "Launch"
+msgstr ""
+
+#: ui/settings_panel.py:509
+msgid "Left toggle = tool on/off    Right toggle = keybind on/off"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:997 skills/Trade_Hub/trade_hub_app.py:1011 skills/Trade_Hub/trade_hub_data.py:63 skills/Trade_Hub/trade_hub_data.py:74
+msgid "Legs"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:262
+msgid "Life s"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:2388
+msgid "Load Cargo Plan"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:818
+msgid "Load Loadout"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:2408
+msgid "Load error: missing ship name"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:293 skills/Mission_Database/ui/app.py:433 skills/Mission_Database/ui/app.py:295 skills/Mission_Database/ui/app.py:234 skills/Mission_Database/ui/app.py:257
+msgid "Loading crafting data..."
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:108
+msgid "Loading data..."
+msgstr ""
+
+#: skills/Mining_Loadout/ui/components/sidebar.py:137
+msgid "Loading data…"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:244
+msgid "Loading mining/resource data..."
+msgstr ""
+
+#: skills/Market_Finder/market_finder/ui/detail_panel.py:127
+msgid "Loading prices..."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1145
+msgid "Loading trade data..."
+msgstr ""
+
+#: skills/Market_Finder/market_finder/ui/app.py:117 skills/Market_Finder/market_finder/ui/app.py:358 skills/Mission_Database/ui/app.py:142
+msgid "Loading..."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:230
+msgid "Loading…"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/main_window.py:310 skills/Mining_Loadout/ui/main_window.py:534
+msgid "Loadout Price:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:794 skills/DPS_Calculator/dps_ui/app.py:820
+msgid "Loadout files (*.json);;All files (*)"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:812
+msgid "Loadout saved: "
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:194
+msgid "Lock"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1444
+msgid "MAIN THRUSTERS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1446
+msgid "MANEUVERING"
+msgstr ""
+
+#: skills/Market_Finder/market_finder/ui/app.py:107
+msgid "MARKET FINDER"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:914
+msgid "MIN PROFIT/SCU"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:907
+msgid "MIN SCU"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1329
+msgid "MINING LASERS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1279
+msgid "MISSILE & BOMB RACKS"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:801
+msgid "MIXED"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:173
+msgid "MODE:"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/components/turret_panel.py:116
+msgid "MODULE SLOT"
+msgstr ""
+
+#: core/skill_registry.py:46
+msgid "Market Finder"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:223 skills/DPS_Calculator/dps_ui/constants.py:282
+msgid "Max"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:590
+msgid "Max Ammos:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:152
+msgid "Max Dist Gm"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:37 skills/Mining_Loadout/ui/constants.py:17
+msgid "Max Power"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:264
+msgid "Max R"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:40 skills/Mining_Loadout/ui/constants.py:21
+msgid "Max Range"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:924
+msgid "Maximum aUEC you have to start a trade. Routes whose first-leg buy cost (price × ship capacity or available stock, whichever is smaller) exceeds this amount are hidden. Leave blank or 0 to show all routes."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:999 skills/Trade_Hub/trade_hub_app.py:1014 skills/Trade_Hub/trade_hub_data.py:65 skills/Trade_Hub/trade_hub_data.py:77
+msgid "Min Avail SCU"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:36 skills/Mining_Loadout/ui/constants.py:16
+msgid "Min Power"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:263
+msgid "Min R"
+msgstr ""
+
+#: core/skill_registry.py:40
+msgid "Mining Loadout"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:329
+msgid "Mining data not available for this version"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:581
+msgid "Missile racks:"
+msgstr ""
+
+#: core/skill_registry.py:34
+msgid "Mission/Craft DB"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:158
+msgid "Missions"
+msgstr ""
+
+#: core/skill_registry.py:71 skills/Mouse_Blocker/ui/app.py:141 skills/Mouse_Blocker/ui/app.py:177
+msgid "Mouse Blocker"
+msgstr ""
+
+#: ui/settings_panel.py:554
+msgid "Mouse wheel adjusts sliders and spinboxes on hover"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/power_widget.py:332
+msgid "NAV"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:819 skills/Trade_Hub/trade_hub_app.py:866
+msgid "NO"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:148 skills/DPS_Calculator/dps_ui/constants.py:162 skills/DPS_Calculator/dps_ui/constants.py:172 skills/DPS_Calculator/dps_ui/constants.py:189 skills/DPS_Calculator/dps_ui/constants.py:198 skills/DPS_Calculator/dps_ui/constants.py:210 skills/DPS_Calculator/dps_ui/constants.py:220 skills/DPS_Calculator/dps_ui/constants.py:230 skills/DPS_Calculator/dps_ui/constants.py:236 skills/DPS_Calculator/dps_ui/constants.py:243 skills/DPS_Calculator/dps_ui/constants.py:253 skills/DPS_Calculator/dps_ui/constants.py:260 skills/DPS_Calculator/dps_ui/constants.py:269 skills/DPS_Calculator/dps_ui/constants.py:280 skills/DPS_Calculator/dps_ui/constants.py:288 skills/DPS_Calculator/dps_ui/constants.py:294 skills/DPS_Calculator/dps_ui/constants.py:302 skills/DPS_Calculator/dps_ui/constants.py:313 skills/DPS_Calculator/dps_ui/constants.py:319 skills/DPS_Calculator/dps_ui/constants.py:325 skills/DPS_Calculator/dps_ui/constants.py:331
+msgid "Name"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:584
+msgid "Name:"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:349
+msgid "No active buyers found for the selected commodities."
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1872 skills/Cargo_loader/cargo_app.py:2098
+msgid "No brush"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:314
+msgid "No crafting data available for this version"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:352
+msgid "No in-stock sellers found for the selected commodities."
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:331
+msgid "No mining data for this version"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:397
+msgid "No route could be built."
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:322
+msgid "No routes loaded yet — wait for data fetch."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1186
+msgid "No weapon slots."
+msgstr ""
+
+#: ui/tiles.py:108
+msgid "Not installed"
+msgstr ""
+
+#: ui/settings_panel.py:778
+msgid "Number of columns"
+msgstr ""
+
+#: ui/settings_panel.py:762
+msgid "Number of rows"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:858
+msgid "ONLY SYSTEM(S) SELECTED:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1366
+msgid "ORE PODS"
+msgstr ""
+
+#: ui/main_window.py:455
+msgid "Open the PlayTime Calculator"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:45 skills/Mining_Loadout/ui/constants.py:28
+msgid "Opt Chrg Rate"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:44 skills/Mining_Loadout/ui/constants.py:27
+msgid "Opt Chrg Wnd"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:39 skills/Mining_Loadout/ui/constants.py:20
+msgid "Opt Range"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1774
+msgid "Optimize"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:995 skills/Trade_Hub/trade_hub_app.py:1009 skills/Trade_Hub/trade_hub_data.py:61 skills/Trade_Hub/trade_hub_data.py:72
+msgid "Origin Terminal"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:165
+msgid "Output"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:46 skills/Mining_Loadout/ui/constants.py:29
+msgid "Overcharge"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:161
+msgid "Owned Blueprints"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:221 skills/Trade_Hub/basket_view.py:283
+msgid "PLAN ROUTE"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:280
+msgid "PLAN SALE"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1840
+msgid "PLANNING MODE"
+msgstr ""
+
+#: ui/main_window.py:449
+msgid "PLAY TIME"
+msgstr ""
+
+#: ui/main_window.py:425
+msgid "PLEDGE STORE"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:621
+msgid "POWER"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1103
+msgid "POWER PLANTS"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:134
+msgid "PTU"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:184
+msgid "Pen"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:595
+msgid "Penetration:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:202
+msgid "Phys"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:608
+msgid "Phys dmg:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:601
+msgid "Phys resist:"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:330
+msgid "Pick a starting terminal, check the commodities to acquire, then click PLAN ROUTE."
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:325
+msgid "Pick a starting terminal, check the commodities to sell, then click PLAN SALE."
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:389
+msgid "Plan failed: "
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:237
+msgid "Port"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:231
+msgid "Port size"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:182 skills/DPS_Calculator/dps_ui/constants.py:205 skills/DPS_Calculator/dps_ui/constants.py:224 skills/DPS_Calculator/dps_ui/constants.py:248 skills/DPS_Calculator/dps_ui/constants.py:275 skills/DPS_Calculator/dps_ui/constants.py:290 skills/DPS_Calculator/dps_ui/constants.py:297
+msgid "Power"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:342
+msgid "Power & Propulsion"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:623
+msgid "Power draw:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:156 skills/DPS_Calculator/dps_ui/constants.py:254
+msgid "Power kW"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:624
+msgid "Power margin:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:622
+msgid "Power output:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:594
+msgid "Power:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:213
+msgid "Pwr"
+msgstr ""
+
+#: ui/main_window.py:495
+msgid "Python not found!"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:619
+msgid "QT fuel:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:617
+msgid "QT speed:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1116
+msgid "QUANTUM DRIVES"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1309
+msgid "QUANTUM INTERDICTION"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1423
+msgid "RADARS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:651
+msgid "RESET"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1445
+msgid "RETRO THRUSTERS"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:987 skills/Trade_Hub/trade_hub_data.py:54
+msgid "ROI"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:775
+msgid "ROUTES"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:178
+msgid "RPS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:246
+msgid "Radius"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:180 skills/DPS_Calculator/dps_ui/constants.py:193 skills/DPS_Calculator/dps_ui/constants.py:296
+msgid "Range"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:174
+msgid "Rank Planner"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:175
+msgid "Raw"
+msgstr ""
+
+#: ui/main_window.py:479 ui/main_window.py:705 ui/main_window.py:716 skills/Mission_Database/ui/app.py:282 skills/Mission_Database/ui/app.py:320 skills/Mission_Database/ui/app.py:334
+msgid "Ready"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/main_window.py:719
+msgid "Refreshing data…"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1865
+msgid "Refreshing from erkul.games…"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1155
+msgid "Refreshing trade data..."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:201
+msgid "Reg/s"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:600
+msgid "Regen/s:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:271
+msgid "Res Mod"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:304
+msgid "Res%"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1802
+msgid "Reset"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:41 skills/Mining_Loadout/ui/constants.py:23
+msgid "Resistance"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:160
+msgid "Resources"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:283
+msgid "Restock"
+msgstr ""
+
+#: ui/tiles.py:151
+msgid "Running"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1353
+msgid "SALVAGE HEADS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/power_widget.py:326
+msgid "SCM"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:615
+msgid "SCM speed:"
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:78
+msgid "SCMDB // MISSION DATABASE"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1528 skills/Trade_Hub/trade_hub_app.py:979 skills/Trade_Hub/trade_hub_data.py:46
+msgid "SCU"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:320
+msgid "SCU↓"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:934
+msgid "SEARCH"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:583
+msgid "SELECTED WEAPON"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:183
+msgid "SELL"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:895
+msgid "SELL LOCATION"
+msgstr ""
+
+#: ui/settings_panel.py:328
+msgid "SETTINGS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:598 skills/DPS_Calculator/dps_ui/app.py:1402
+msgid "SHIELDS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1389
+msgid "SHIP MODULES"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:612
+msgid "SHIP SPECS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:629
+msgid "SIGNATURES"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/components/turret_panel.py:62
+msgid "SIZE"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:196
+msgid "START LOCATION:"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:921
+msgid "STARTING INVESTMENT (aUEC)"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:877
+msgid "SYSTEM: BUY"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:883
+msgid "SYSTEM: SELL"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:2355
+msgid "Save Cargo Plan"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:792
+msgid "Save Loadout"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:2382
+msgid "Saved: "
+msgstr ""
+
+#: ui/settings_panel.py:589
+msgid "Scale all UI elements for high-res monitors"
+msgstr ""
+
+#: ui/settings_panel.py:547
+msgid "Scroll on hover"
+msgstr ""
+
+#: skills/Market_Finder/market_finder/ui/app.py:179
+msgid "Search items..."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:935
+msgid "Search..."
+msgstr ""
+
+#: skills/Mining_Loadout/ui/components/stats_panel.py:117
+msgid "Select a ship and equipment above"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1824
+msgid "Select a ship to begin."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:413
+msgid "Select a ship to view stats."
+msgstr ""
+
+#: skills/Market_Finder/market_finder/ui/detail_panel.py:84
+msgid "Select an item to view details"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:339
+msgid "Select at least one commodity."
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:214
+msgid "Select commodities..."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/widgets.py:261
+msgid "Select component or"
+msgstr ""
+
+#: ui/settings_panel.py:897
+msgid "Select the display language for all tools."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/widgets.py:451
+msgid "Select…"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:983 skills/Trade_Hub/trade_hub_data.py:50
+msgid "Sell"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:981 skills/Trade_Hub/trade_hub_data.py:48
+msgid "Sell At"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:896
+msgid "Sell location..."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:884
+msgid "Sell system..."
+msgstr ""
+
+#: skills/Mission_Database/ui/app.py:117 skills/Mission_Database/ui/app.py:487
+msgid "Set hotkey"
+msgstr ""
+
+#: ui/main_window.py:549
+msgid "Settings"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:307
+msgid "Shat%"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/constants.py:48 skills/Mining_Loadout/ui/constants.py:31
+msgid "Shatter"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:390
+msgid "Shield:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:226
+msgid "Ship"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:851
+msgid "Ship..."
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:238
+msgid "Size"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:585
+msgid "Size:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:274
+msgid "Slots"
+msgstr ""
+
+#: skills/Market_Finder/market_finder/ui/ship_table.py:80
+msgid "Spaceship"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:179 skills/DPS_Calculator/dps_ui/constants.py:192
+msgid "Speed"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:151
+msgid "Speed km/s"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:153
+msgid "Spool s"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:181
+msgid "Spread"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:593
+msgid "Spread:"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1946
+msgid "Starting Income  (aUEC)"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:202
+msgid "Starting terminal..."
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:996 skills/Trade_Hub/trade_hub_app.py:1010 skills/Trade_Hub/trade_hub_data.py:62 skills/Trade_Hub/trade_hub_data.py:73
+msgid "Sys"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/widgets.py:360
+msgid "Sz"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1343
+msgid "TOOL ARMS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1266
+msgid "TURRETS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:273
+msgid "Throttle"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:309
+msgid "Time"
+msgstr ""
+
+#: ui/settings_panel.py:374
+msgid "Tools"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:627
+msgid "Total cooling:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:190
+msgid "Track"
+msgstr ""
+
+#: core/skill_registry.py:52
+msgid "Trade Hub"
+msgstr ""
+
+#: ui/settings_panel.py:722
+msgid "Turn this keybind on or off"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:173 skills/DPS_Calculator/dps_ui/constants.py:332
+msgid "Type"
+msgstr ""
+
+#: ui/settings_panel.py:582
+msgid "UI Scale"
+msgstr ""
+
+#: ui/main_window.py:396
+msgid "UPDATE"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:997
+msgid "Uncheck All"
+msgstr ""
+
+#: ui/main_window.py:715
+msgid "Up to date"
+msgstr ""
+
+#: ui/main_window.py:709
+msgid "Update available"
+msgstr ""
+
+#: ui/main_window.py:704
+msgid "Update check failed"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:849
+msgid "VEHICLE:"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:772
+msgid "VIEW MODE:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:570
+msgid "WEAPON DPS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1261
+msgid "WEAPONS"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:580
+msgid "Weapon slots:"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/constants.py:306
+msgid "Win"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:815 skills/Trade_Hub/trade_hub_app.py:862
+msgid "YES"
+msgstr ""
+
+#: skills/Mining_Loadout/ui/components/stats_panel.py:103 skills/Mining_Loadout/ui/main_window.py:310 skills/Mining_Loadout/ui/main_window.py:532 skills/Mining_Loadout/ui/main_window.py:534 skills/Trade_Hub/trade_hub_app.py:1000 skills/Trade_Hub/trade_hub_app.py:1015
+msgid "aUEC"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:923
+msgid "e.g. 2000000"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:1696 skills/DPS_Calculator/dps_ui/app.py:1697
+msgid "equipped"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:599 skills/DPS_Calculator/dps_ui/app.py:606
+msgid "hp"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/widgets.py:267
+msgid "leave empty"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1509 skills/Trade_Hub/trade_hub_app.py:1510
+msgid "loops"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:579
+msgid "missile dmg"
+msgstr ""
+
+#: skills/Trade_Hub/trade_hub_app.py:1514 skills/Trade_Hub/trade_hub_app.py:1515
+msgid "routes"
+msgstr ""
+
+#: skills/Trade_Hub/basket_view.py:114
+msgid "unresolved: "
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:571
+msgid "── Pilot"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:575
+msgid "── Turret / Gunner"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:266
+msgid "⟳ Refresh"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:250
+msgid "⬆ Load Loadout"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1399
+msgid "⬆ Load Plan"
+msgstr ""
+
+#: skills/DPS_Calculator/dps_ui/app.py:244
+msgid "⬇ Save Loadout"
+msgstr ""
+
+#: skills/Cargo_loader/cargo_app.py:1393
+msgid "⬇ Save Plan"
+msgstr ""
+
